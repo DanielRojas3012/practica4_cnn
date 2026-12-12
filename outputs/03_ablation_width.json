@@ -1,0 +1,116 @@
+{
+  "familia": "width",
+  "opciones": {
+    "part": "ablation",
+    "fake": false,
+    "subset": null,
+    "threads": null,
+    "epochs": 4,
+    "seed": 0,
+    "seeds": [
+      0,
+      1
+    ],
+    "ablation": "width",
+    "batch": 64,
+    "lr": 0.001
+  },
+  "resultados": [
+    {
+      "variante": "(8,16)",
+      "seed": 0,
+      "parametros": 52138,
+      "val_acc": 0.8924,
+      "train_acc_epoca": 0.8988909090909091,
+      "train_acc_eval": 0.9112727272727272,
+      "brecha_train_val": 0.018872727272727263,
+      "seg_por_epoca": 13.017343624989735,
+      "curva_val": [
+        0.8496,
+        0.875,
+        0.8844,
+        0.8924
+      ]
+    },
+    {
+      "variante": "(16,32)",
+      "seed": 0,
+      "parametros": 105866,
+      "val_acc": 0.899,
+      "train_acc_epoca": 0.9101272727272727,
+      "train_acc_eval": 0.9204,
+      "brecha_train_val": 0.021399999999999975,
+      "seg_por_epoca": 21.543865949992323,
+      "curva_val": [
+        0.863,
+        0.8828,
+        0.895,
+        0.899
+      ]
+    },
+    {
+      "variante": "(32,64)",
+      "seed": 0,
+      "parametros": 220234,
+      "val_acc": 0.9038,
+      "train_acc_epoca": 0.9228909090909091,
+      "train_acc_eval": 0.9285454545454546,
+      "brecha_train_val": 0.024745454545454515,
+      "seg_por_epoca": 45.86342214996694,
+      "curva_val": [
+        0.8788,
+        0.8916,
+        0.903,
+        0.9038
+      ]
+    },
+    {
+      "variante": "(8,16)",
+      "seed": 1,
+      "parametros": 52138,
+      "val_acc": 0.8938,
+      "train_acc_epoca": 0.8970545454545454,
+      "train_acc_eval": 0.9076545454545455,
+      "brecha_train_val": 0.013854545454545453,
+      "seg_por_epoca": 11.116047349991277,
+      "curva_val": [
+        0.852,
+        0.8724,
+        0.8798,
+        0.8938
+      ]
+    },
+    {
+      "variante": "(16,32)",
+      "seed": 1,
+      "parametros": 105866,
+      "val_acc": 0.9016,
+      "train_acc_epoca": 0.9122181818181818,
+      "train_acc_eval": 0.9277818181818182,
+      "brecha_train_val": 0.026181818181818195,
+      "seg_por_epoca": 22.751704824971966,
+      "curva_val": [
+        0.87,
+        0.8884,
+        0.8884,
+        0.9016
+      ]
+    },
+    {
+      "variante": "(32,64)",
+      "seed": 1,
+      "parametros": 220234,
+      "val_acc": 0.9026,
+      "train_acc_epoca": 0.9226,
+      "train_acc_eval": 0.9344545454545454,
+      "brecha_train_val": 0.03185454545454547,
+      "seg_por_epoca": 45.06596892501693,
+      "curva_val": [
+        0.8768,
+        0.8936,
+        0.8996,
+        0.9026
+      ]
+    }
+  ]
+}

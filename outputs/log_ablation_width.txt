@@ -1,0 +1,39 @@
+Dispositivo: cpu | hilos: 4 | PyTorch 2.15.0+cpu
+[width] (8,16)  seed=0  (52,138 parámetros)
+  época 1: train_acc=0.8118  val_acc=0.8496  (13.1 s)
+  época 2: train_acc=0.8739  val_acc=0.8750  (15.2 s)
+  época 3: train_acc=0.8899  val_acc=0.8844  (12.9 s)
+  época 4: train_acc=0.8989  val_acc=0.8924  (10.8 s)
+[width] (16,32)  seed=0  (105,866 parámetros)
+  época 1: train_acc=0.8282  val_acc=0.8630  (22.2 s)
+  época 2: train_acc=0.8862  val_acc=0.8828  (23.7 s)
+  época 3: train_acc=0.9015  val_acc=0.8950  (20.7 s)
+  época 4: train_acc=0.9101  val_acc=0.8990  (19.6 s)
+[width] (32,64)  seed=0  (220,234 parámetros)
+  época 1: train_acc=0.8408  val_acc=0.8788  (46.4 s)
+  época 2: train_acc=0.8955  val_acc=0.8916  (42.5 s)
+  época 3: train_acc=0.9131  val_acc=0.9030  (44.5 s)
+  época 4: train_acc=0.9229  val_acc=0.9038  (50.0 s)
+[width] (8,16)  seed=1  (52,138 parámetros)
+  época 1: train_acc=0.7987  val_acc=0.8520  (11.1 s)
+  época 2: train_acc=0.8704  val_acc=0.8724  (11.6 s)
+  época 3: train_acc=0.8867  val_acc=0.8798  (10.8 s)
+  época 4: train_acc=0.8971  val_acc=0.8938  (10.9 s)
+[width] (16,32)  seed=1  (105,866 parámetros)
+  época 1: train_acc=0.8241  val_acc=0.8700  (24.6 s)
+  época 2: train_acc=0.8880  val_acc=0.8884  (22.8 s)
+  época 3: train_acc=0.9034  val_acc=0.8884  (22.2 s)
+  época 4: train_acc=0.9122  val_acc=0.9016  (21.4 s)
+[width] (32,64)  seed=1  (220,234 parámetros)
+  época 1: train_acc=0.8415  val_acc=0.8768  (43.9 s)
+  época 2: train_acc=0.8964  val_acc=0.8936  (48.8 s)
+  época 3: train_acc=0.9119  val_acc=0.8996  (44.5 s)
+  época 4: train_acc=0.9226  val_acc=0.9026  (43.0 s)
+
+Variante       seed  Parámetros  Val acc  Brecha  s/época
+(8,16)            0      52,138   0.8924  0.0189     13.0
+(16,32)           0     105,866   0.8990  0.0214     21.5
+(32,64)           0     220,234   0.9038  0.0247     45.9
+(8,16)            1      52,138   0.8938  0.0139     11.1
+(16,32)           1     105,866   0.9016  0.0262     22.8
+(32,64)           1     220,234   0.9026  0.0319     45.1

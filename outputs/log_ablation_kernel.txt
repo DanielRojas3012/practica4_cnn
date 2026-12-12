@@ -1,0 +1,27 @@
+Dispositivo: cpu | hilos: 4 | PyTorch 2.15.0+cpu
+[kernel] 3×3  seed=0  (105,866 parámetros)
+  época 1: train_acc=0.8282  val_acc=0.8630  (30.2 s)
+  época 2: train_acc=0.8862  val_acc=0.8828  (24.3 s)
+  época 3: train_acc=0.9015  val_acc=0.8950  (26.2 s)
+  época 4: train_acc=0.9101  val_acc=0.8990  (29.0 s)
+[kernel] 5×5  seed=0  (114,314 parámetros)
+  época 1: train_acc=0.8316  val_acc=0.8720  (25.5 s)
+  época 2: train_acc=0.8900  val_acc=0.8928  (25.5 s)
+  época 3: train_acc=0.9062  val_acc=0.9016  (24.8 s)
+  época 4: train_acc=0.9157  val_acc=0.9008  (25.1 s)
+[kernel] 3×3  seed=1  (105,866 parámetros)
+  época 1: train_acc=0.8241  val_acc=0.8700  (25.2 s)
+  época 2: train_acc=0.8880  val_acc=0.8884  (19.6 s)
+  época 3: train_acc=0.9034  val_acc=0.8884  (18.4 s)
+  época 4: train_acc=0.9122  val_acc=0.9016  (19.2 s)
+[kernel] 5×5  seed=1  (114,314 parámetros)
+  época 1: train_acc=0.8288  val_acc=0.8690  (24.7 s)
+  época 2: train_acc=0.8914  val_acc=0.8934  (31.2 s)
+  época 3: train_acc=0.9071  val_acc=0.8908  (25.5 s)
+  época 4: train_acc=0.9156  val_acc=0.9014  (25.3 s)
+
+Variante       seed  Parámetros  Val acc  Brecha  s/época
+3×3               0     105,866   0.8990  0.0214     27.4
+5×5               0     114,314   0.9008  0.0274     25.2
+3×3               1     105,866   0.9016  0.0262     20.6
+5×5               1     114,314   0.9014  0.0252     26.7

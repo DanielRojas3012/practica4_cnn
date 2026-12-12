@@ -1,0 +1,16 @@
+Dispositivo: cpu | hilos: 4 | PyTorch 2.15.0+cpu
+Modelo final {'c1': 32, 'c2': 64, 'kernel': 3, 'use_bn': True, 'dropout': 0.0}, aumento=False: 220,330 parámetros
+  época 1: train_acc=0.8615  val_acc=0.8860  (44.8 s)
+  época 2: train_acc=0.9049  val_acc=0.9036  (43.9 s)
+  época 3: train_acc=0.9161  val_acc=0.9062  (42.6 s)
+  época 4: train_acc=0.9255  val_acc=0.9122  (43.3 s)
+  época 5: train_acc=0.9340  val_acc=0.9202  (42.7 s)
+
+Exactitud en PRUEBA: 0.9149   (validación final: 0.9202)
+Pares más confundidos:
+  Camiseta/top <-> Camisa: 191  (Camiseta/top->Camisa: 103, Camisa->Camiseta/top: 88)
+  Abrigo <-> Camisa: 120  (Abrigo->Camisa: 48, Camisa->Abrigo: 72)
+  Suéter <-> Camisa: 107  (Suéter->Camisa: 61, Camisa->Suéter: 46)
+  Suéter <-> Abrigo: 92  (Suéter->Abrigo: 62, Abrigo->Suéter: 30)
+  Tenis <-> Botín: 65  (Tenis->Botín: 11, Botín->Tenis: 54)
+Guardadas las figuras 04 a 07 en outputs/

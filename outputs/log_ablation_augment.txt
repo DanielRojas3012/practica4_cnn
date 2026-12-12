@@ -1,0 +1,27 @@
+Dispositivo: cpu | hilos: 4 | PyTorch 2.15.0+cpu
+[augment] sin aumento  seed=0  (105,866 parámetros)
+  época 1: train_acc=0.8282  val_acc=0.8630  (17.6 s)
+  época 2: train_acc=0.8862  val_acc=0.8828  (19.8 s)
+  época 3: train_acc=0.9015  val_acc=0.8950  (17.3 s)
+  época 4: train_acc=0.9101  val_acc=0.8990  (17.3 s)
+[augment] con aumento  seed=0  (105,866 parámetros)
+  época 1: train_acc=0.7634  val_acc=0.8412  (17.9 s)
+  época 2: train_acc=0.8371  val_acc=0.8618  (18.5 s)
+  época 3: train_acc=0.8560  val_acc=0.8726  (17.9 s)
+  época 4: train_acc=0.8696  val_acc=0.8794  (17.9 s)
+[augment] sin aumento  seed=1  (105,866 parámetros)
+  época 1: train_acc=0.8241  val_acc=0.8700  (18.1 s)
+  época 2: train_acc=0.8880  val_acc=0.8884  (16.9 s)
+  época 3: train_acc=0.9034  val_acc=0.8884  (18.1 s)
+  época 4: train_acc=0.9122  val_acc=0.9016  (17.7 s)
+[augment] con aumento  seed=1  (105,866 parámetros)
+  época 1: train_acc=0.7589  val_acc=0.8390  (17.7 s)
+  época 2: train_acc=0.8409  val_acc=0.8680  (18.5 s)
+  época 3: train_acc=0.8597  val_acc=0.8754  (18.0 s)
+  época 4: train_acc=0.8687  val_acc=0.8804  (18.1 s)
+
+Variante       seed  Parámetros  Val acc  Brecha  s/época
+sin aumento       0     105,866   0.8990  0.0214     18.0
+con aumento       0     105,866   0.8794  0.0112     18.1
+sin aumento       1     105,866   0.9016  0.0262     17.7
+con aumento       1     105,866   0.8804  0.0098     18.1

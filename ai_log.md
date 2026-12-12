@@ -1,0 +1,9 @@
+# Declaración de uso de IA generativa
+
+Herramienta: Claude (Anthropic), modelo Claude Opus 5.5, entre el 2 y el 11 de diciembre de 2026.
+
+Hice la práctica de forma individual y usé IA como apoyo para entender el enunciado y los conceptos (conteo de parámetros, BatchNorm, dropout, aumento de datos), para completar los seis bloques de `cnn_lab.py`, la gráfica resumen de las ablaciones (`figura_ablaciones.py`), la guía para correr todo en mi laptop y el borrador del reporte, incluidas las respuestas a las preguntas guía. La hipótesis de ablación la escribí yo y la IA me ayudó a completarla con la justificación de cada factor y el criterio de medición. La declaro porque la práctica pide identificar toda la asistencia de IA generativa.
+
+Lo que hice yo: escribí la hipótesis antes de volver a correr los experimentos, corrí todos los experimentos en mi laptop (AMD Ryzen 7 3700U, 8 GB de RAM, PyTorch 2.15 en CPU) con los comandos del README, comprobé la prueba de cordura (salida de 8 × 10 y 105,866 parámetros, igual que la cuenta a mano), revisé el código y los resultados hasta poder explicarlos, verifiqué que las cifras del reporte coincidieran con los JSON de `outputs/` y escribí la reflexión sobre el uso de IA.
+
+Errores del modelo que se detectaron: el código imprimía una flecha (→) que la terminal de Windows no puede escribir en un archivo, y el modelo final se detuvo justo después de calcular la exactitud de prueba, sin guardar las figuras; se cambió ese carácter y se repitió la corrida idéntica (misma configuración y semilla, mismo 0.915). La gráfica de ablaciones tenía fijo el valor de la CNN base de una corrida anterior y leía los JSON con la codificación equivocada en Windows ("3Ã—3"); se corrigió para que use mis datos. La estimación de tiempo también fue errónea: 15 a 25 minutos contra cerca de una hora real.

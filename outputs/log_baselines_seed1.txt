@@ -1,0 +1,14 @@
+Dispositivo: cpu | hilos: 4 | PyTorch 2.15.0+cpu
+Prueba de cordura: torch.Size([8, 10]) | count_params(SimpleCNN()) = 105866
+MLP: 109,386 parámetros
+  época 1: train_acc=0.8228  val_acc=0.8498  (4.7 s)
+  época 2: train_acc=0.8683  val_acc=0.8696  (4.9 s)
+  época 3: train_acc=0.8815  val_acc=0.8524  (4.0 s)
+CNN: 105,866 parámetros
+  época 1: train_acc=0.8241  val_acc=0.8700  (20.9 s)
+  época 2: train_acc=0.8880  val_acc=0.8884  (20.3 s)
+  época 3: train_acc=0.9034  val_acc=0.8884  (24.7 s)
+
+Modelo  Parámetros   Val acc  Train acc  s/época
+MLP        109,386    0.8524     0.8815      4.5
+CNN        105,866    0.8884     0.9034     21.9
